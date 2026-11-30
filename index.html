@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orbit Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud">
+    <span>Score: <b id="score">0</b></span>
+    <span>Best: <b id="best">0</b></span>
+  </div>
+  <canvas id="game"></canvas>
+  <div id="overlay">
+    <h1>Orbit Runner</h1>
+    <p>Your ship circles the planet. Hop between the three orbits to dodge asteroids and grab the glowing orbs.</p>
+    <p class="keys">
+      <b>↑ / W</b> outer orbit &nbsp; <b>↓ / S</b> inner orbit<br>
+      On touch: tap the top or bottom half of the screen
+    </p>
+    <button id="start">Play</button>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

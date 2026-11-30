@@ -1,0 +1,68 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: #070b1a;
+  color: #e8ecff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+}
+
+#hud {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  pointer-events: none;
+}
+
+#hud b { color: #7fe3ff; font-variant-numeric: tabular-nums; }
+
+#overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 16px;
+  text-align: center;
+  background: rgba(7, 11, 26, 0.78);
+}
+
+#overlay.hidden { display: none; }
+
+#overlay h1 {
+  font-size: clamp(36px, 8vw, 64px);
+  letter-spacing: 2px;
+  color: #7fe3ff;
+}
+
+#overlay p { max-width: 440px; line-height: 1.5; color: #b8c2e8; }
+#overlay .keys b { color: #ffd36e; }
+
+#start {
+  margin-top: 8px;
+  padding: 12px 40px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #070b1a;
+  background: #7fe3ff;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+#start:hover { background: #a9eeff; }
